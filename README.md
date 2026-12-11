@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4869](https://img.shields.io/badge/unsolved--science-PR%20%234869-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4869)
 [![Verify Lean 4](https://github.com/sntntHb/bck-subalgebra-characterization-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bck-subalgebra-characterization-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076004.svg)](https://doi.org/10.5281/zenodo.25076004)
 
 This directory contains a complete, machine-checked resolution of **Open Problems 6, 7 (both subalgebra and ideal parts), 8, 9, and 11** from:
 
