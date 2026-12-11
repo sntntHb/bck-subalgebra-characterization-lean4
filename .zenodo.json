@@ -1,0 +1,16 @@
+{
+  "title": "FORM-21609: Complete Structural Resolution of Open Problems 6, 7, 8, 9, and 11 in Dudek (2001)",
+  "description": "Standalone Init-only Lean 4 formalization resolving Open Problems 6, 7, 8, 9, and 11 of W. A. Dudek (2001), Unsolved Problems in BCK-Algebras (FORM-21609)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

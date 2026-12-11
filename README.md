@@ -1,6 +1,7 @@
 # FORM-21609: Complete Structural Resolution of Open Problems 6, 7, 8, 9, and 11 in Dudek (2001)
 
 [![unsolved-science PR #4869](https://img.shields.io/badge/unsolved--science-PR%20%234869-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4869)
+[![Verify Lean 4](https://github.com/sntntHb/bck-subalgebra-characterization-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bck-subalgebra-characterization-lean4/actions/workflows/verify.yml)
 
 This directory contains a complete, machine-checked resolution of **Open Problems 6, 7 (both subalgebra and ideal parts), 8, 9, and 11** from:
 
